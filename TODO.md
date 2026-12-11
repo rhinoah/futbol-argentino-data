@@ -26,6 +26,12 @@ Wikipedia y cierran con la tabla de RSSSF. Otros `75`, del Argentino A 2006-07 a
 los respalda la tabla de Wikipedia. Ningún partido espera una fecha: los `6` que están
 sin fecha no se jugaron.
 
+- **El catálogo no tiene los torneos de 2027.** `fad/torneos.py` lista los seis de 2026
+  como en curso y ninguno del año que viene. Cuando arranque la temporada, en enero, la
+  actualización diaria va a seguir leyendo sólo las páginas de 2026 y no va a publicar
+  ningún partido nuevo, sin avisar. Hay que sumar las de 2027 cuando Wikipedia las
+  publique, y cerrar las de 2026 a medida que terminan: la Copa Argentina 2026 ya tiene
+  sus `63` partidos.
 - **Antes de donde arranca cada división del ascenso Wikipedia casi no publica
   partidos.** Medida la temporada anterior de cada una, la B Nacional 2006-07 da 7 sin
   fecha, la Primera B 2009-10 y la Primera C 2007-08 dan 4, y el Argentino A 2003-04 da
