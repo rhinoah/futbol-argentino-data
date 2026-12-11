@@ -248,6 +248,7 @@ PADRON: tuple[Cancha, ...] = (
     Cancha("Municipal Eva Perón"),
     Cancha("Municipal General San Martín"),
     Cancha("Municipal Gral. San Martín"),
+    Cancha("Norberto Tomaghello"),
     Cancha("Norman Lee"),
     Cancha("Nueva Chicago", alias=("República de Mataderos",),
            articulo="Estadio Nueva Chicago"),
