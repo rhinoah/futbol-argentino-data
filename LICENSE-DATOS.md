@@ -115,7 +115,7 @@ salieron y quién fue local. En las filas que salen enteras de ahí viaja ademá
 que el archivo diga de la ronda, la zona, la tanda de penales o un partido que no
 terminó. Nada más entra al dataset: sus tablas de posiciones se leen para
 verificar, y los archivos no están en este repositorio (`.cache/` no se versiona).
-Lo que sí hay en el código, en los tests y en el README son renglones sueltos,
+Lo que sí hay en el código, en los tests y en `docs/` son renglones sueltos,
 citados para documentar el formato o como evidencia de una corrección, y dos tablas
 de `arg89` transcriptas en `tests/test_build.py` como testigo de la temporada
 1988-89: la final del campeonato —seis de sus trece columnas— y la de tandas de

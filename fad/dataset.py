@@ -20,7 +20,7 @@ DOS DECISIONES QUE PARECEN DETALLES Y NO LO SON
 2. **`neutral` sale del reglamento de la competencia, no del estadio.** La Copa
    Argentina se juega a partido unico en cancha neutral y su pagina lo dice ronda
    por ronda, asi que ahi el dato se afirma con fundamento. En las ligas es
-   `false` con el alcance que declara el README: el partido se jugo donde dice el
+   `false` con el alcance que declara docs/esquema.md: el partido se jugo donde dice el
    fixture. NO detecta mudanzas puntuales -- un partido de liga que se muda de
    cancha sigue figurando `false`. Se prefirio decir eso y documentarlo antes que
    deducir la localia comparando el estadio contra un padron que todavia no
@@ -219,7 +219,7 @@ def _confundibles(a: str, b: str) -> bool:
 # Las Heras en el Malvinas Argentinas quedo inerte cuando el Desempate de 2014
 # paso a marcarse neutral: la pareja que hacia saltar el aviso desaparecio sola.
 # Una entrada que no silencia nada hoy no es gratis -- es un permiso abierto para
-# tapar el aviso de manana. La evidencia de esa queda en el README y en el
+# tapar el aviso de manana. La evidencia de esa queda en docs/bitacora.md y en el
 # historial; la lista se queda solo con lo que sostiene algo.
 ALQUILERES = {
     ("Centenario", "Argentino de Quilmes"):

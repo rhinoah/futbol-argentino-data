@@ -1812,7 +1812,7 @@ MARCADORES: tuple[Marcador, ...] = (
     # leia solo el primero, con lo que las dos fuentes parecian pelearse. AHORA EL
     # LECTOR LEE LA NOTA -- ver `_FALLADO` en `fad/rsssf.py` --, los dos coinciden
     # solos y esos dos arbitrajes se borraron: una correccion que ya no corrige
-    # nada es peso muerto. La evidencia de prensa de los dos quedo en el README.
+    # nada es peso muerto. La evidencia de prensa de los dos quedo en docs/bitacora.md.
     #
     # Leer la nota destapo este, que estaba tapado al reves: aca la que publica el
     # marcador de la cancha es LA PAGINA, y RSSSF el del fallo. La misma pagina usa
